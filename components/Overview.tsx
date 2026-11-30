@@ -3,6 +3,7 @@ import Image from 'next/image'
 import Link from 'next/link'
 import React from 'react'
 import wcaWhiteLogo from '../images/WCA-White.png'
+import youtubeWhiteIcon from '../images/youtube-white.webp'
 import GovernmentRepresentation from './GovernmentRepresentation'
 
 const whyThisSummitCards = [
@@ -79,13 +80,22 @@ export default function Overview() {
         <p className="p-2 text-2xl md:text-2xl lg:text-4xl xl:text-5xl [@media(min-width:1600px)]:text-6xl font-semibold md:whitespace-nowrap drop-shadow-xl text-[#FFBF00]">
           Where Climate, Capital and Supply Chains Converge
         </p>
-        <div className="flex flex-col gap-3 mt-4 sm:flex-row">
+        <div className="flex flex-col items-stretch gap-3 mt-4 [@media(min-width:1440px)]:flex-row">
             <Link
                 href="/interest"
-                className="rounded-xl bg-lime-700 px-8 py-4 text-2xl md:text-3xl font-bold text-white transition duration-300 hover:bg-lime-800"
+                className="flex items-center justify-center rounded-xl bg-lime-700 px-6 sm:px-8 py-4 text-xl sm:text-2xl [@media(min-width:1600px)]:text-3xl font-bold text-white transition duration-300 hover:bg-lime-800"
             >
                 REGISTER INTEREST FOR 2027
             </Link>
+            <a
+                href="https://youtu.be/1iGHMBcU9YI?si=ANgl6P8M7gSpfXwT"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center justify-center gap-3 rounded-xl border border-white/30 bg-gray-500/50 px-6 sm:px-8 py-4 text-xl sm:text-2xl [@media(min-width:1600px)]:text-3xl font-bold text-white backdrop-blur-sm transition duration-300 hover:bg-gray-500/70"
+            >
+                <Image src={youtubeWhiteIcon} alt="" aria-hidden="true" className="h-7 w-auto md:h-8" />
+                WATCH 2026 HIGHLIGHTS
+            </a>
         </div>
     </div>
 </div>
